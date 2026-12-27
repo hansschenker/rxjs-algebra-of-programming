@@ -204,4 +204,4 @@ node --test test/minimum-segment.test.mjs
 - Richard Bird and Oege de Moor, [*Algebra of Programming*](https://www.cs.ox.ac.uk/publications/books/algebra/).
 - [RxJS 7.8.2 source](https://github.com/ReactiveX/rxjs/tree/7.8.2) · [scan and reduce internals](https://github.com/ReactiveX/rxjs/blob/7.8.2/src/internal/operators/scanInternals.ts) · [startWith](https://github.com/ReactiveX/rxjs/blob/7.8.2/src/internal/operators/startWith.ts).
 
-[Research index](../README.md)
+[Research index](../README.md) · [Next · The Algebra Already Implemented in RxJS 7.8.2](ALG-10.md)

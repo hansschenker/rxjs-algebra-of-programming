@@ -1,0 +1,11 @@
+{
+  "name": "rxjs-algebra-experiments",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "tsc --strict --noEmit --target ES2022 --module NodeNext ALG-10.test.mts && node --test ALG-10.test.mts"
+  },
+  "engines": { "node": ">=24" },
+  "dependencies": { "rxjs": "7.8.2" },
+  "devDependencies": { "@types/node": "24.19.5", "typescript": "5.8.3" }
+}
