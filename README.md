@@ -18,9 +18,13 @@ Target: RxJS 7.8.2, TypeScript, functional style. Inspired by Richard Bird and O
 - [ALG-08 — Property-based Verification](chapters/ALG-08.md)
 - [ALG-09 — Automated Program Derivation](chapters/ALG-09.md)
 
+## Worked example
+
+A bike station opens with eight bikes, closes with ten and loses seven along the way. [Follow Richard Bird’s list calculation in ALG-09](chapters/ALG-09.md#deriving-the-minimum-segment-sum) to discover why two numbers of state suffice. Compare a live display with a report issued only at closing, then [run the independent checks](chapters/ALG-09.md#verification).
+
 ## Method
 
-Intuition → Specification → Verification. Each law states its observation model, preconditions, counterexamples and verification obligations. Observe values, time, order, concurrency, cancellation, termination, sharing and effects. Candidate laws are not universally valid; tests are not proofs. Initial chapters are research specifications, not executed experiments.
+Intuition → Specification → Verification. Each law states its observation model, preconditions, counterexamples and verification obligations. Observe values, time, order, concurrency, cancellation, termination, sharing and effects. Each candidate law has a scope. ALG-01 through ALG-08 outline research specifications. ALG-09 includes a worked derivation and a tested RxJS implementation. Automating the derivation remains a research goal.
 
 ## Essential statements
 
